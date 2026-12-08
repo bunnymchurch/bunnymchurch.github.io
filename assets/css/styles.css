@@ -107,3 +107,27 @@ th{background:#dfe3e9}
   .sample-grid{grid-template-columns:1fr}
   .sample-card{min-height:0}
 }
+
+
+/* Navigation hit-area and width correction */
+@media(min-width:801px){
+  .topbar{
+    width:11rem;
+    height:106px;
+    bottom:auto;
+    padding:10px 12px;
+  }
+  .sidebar{
+    width:11rem;
+    top:132px;
+    bottom:12px;
+    padding:8px 4px 12px;
+  }
+  .layout{margin-left:calc(11rem + 24px)}
+  .nav-label{margin-left:10px;margin-right:10px}
+  .nav-link{font-size:12px;padding:11px 10px;line-height:1.3}
+}
+@media(max-width:800px){
+  .topbar{width:auto;height:64px;bottom:auto}
+  .sidebar{width:auto;top:64px}
+}
