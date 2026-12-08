@@ -194,3 +194,17 @@ th{background:#dfe3e9}
   .sidebar::-webkit-scrollbar{width:9px}
   .sidebar::-webkit-scrollbar-thumb{background:#aeb5c0;border-radius:20px}
 }
+
+
+/* Distinct active-page colors for each portfolio navigation destination */
+.sidebar .nav-link.active[href="index.html"]{background:#ffcf4a!important;color:#202126!important}
+.sidebar .nav-link.active[href="about.html"]{background:#bfe8d0!important;color:#173b2a!important}
+.sidebar .nav-link.active[href="projects.html"]{background:#cdb4fa!important;color:#35205b!important}
+.sidebar .nav-link.active[href="case-study.html"]{background:#ffbda9!important;color:#5a2417!important}
+.sidebar .nav-link.active[href="oobe-case-study.html"]{background:#b9dcff!important;color:#163b63!important}
+.sidebar .nav-link.active[href="samples/user-guide.html"]{background:#f6c6df!important;color:#5b2341!important}
+.sidebar .nav-link.active[href="samples/api-reference.html"]{background:#c7d1ff!important;color:#27346c!important}
+.sidebar .nav-link.active[href="samples/troubleshooting.html"]{background:#d6e9a8!important;color:#34451a!important}
+.sidebar .nav-link.active[href="samples/release-notes.html"]{background:#ffd1a8!important;color:#60340e!important}
+.sidebar .nav-link.active[href="skills.html"]{background:#aee5e8!important;color:#16464a!important}
+.sidebar .nav-link.active[href="contact.html"]{background:#f3c4b8!important;color:#5b2b20!important}
