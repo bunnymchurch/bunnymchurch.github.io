@@ -256,3 +256,10 @@ body[class*="page-"] .sample-card{
 body[class*="page-"] .sample-card p{color:#42454c!important}
 body[class*="page-"] .sample-card .read-more{color:#202126!important}
 body[class*="page-"] .sample-card:hover{filter:brightness(.97)}
+
+
+/* Sample-page navigation uses paths relative to the /samples/ directory */
+.sidebar .nav-link.active[href="user-guide.html"]{background:#f6c6df!important;color:#5b2341!important}
+.sidebar .nav-link.active[href="api-reference.html"]{background:#c7d1ff!important;color:#27346c!important}
+.sidebar .nav-link.active[href="troubleshooting.html"]{background:#d6e9a8!important;color:#34451a!important}
+.sidebar .nav-link.active[href="release-notes.html"]{background:#ffd1a8!important;color:#60340e!important}
