@@ -230,3 +230,29 @@ h1{
   h1{font-size:clamp(2.35rem,10vw,3.6rem)}
   .page-subtitle{font-size:clamp(1.05rem,4.5vw,1.3rem)}
 }
+
+
+/* Page-specific accent bubbles match each page's active navigation color */
+body.page-home{--page-accent:#ffcf4a}
+body.page-about{--page-accent:#bfe8d0}
+body.page-projects{--page-accent:#cdb4fa}
+body.page-case-study{--page-accent:#ffbda9}
+body.page-oobe{--page-accent:#b9dcff}
+body.page-user-guide{--page-accent:#f6c6df}
+body.page-api-reference{--page-accent:#c7d1ff}
+body.page-troubleshooting{--page-accent:#d6e9a8}
+body.page-release-notes{--page-accent:#ffd1a8}
+body.page-skills{--page-accent:#aee5e8}
+body.page-contact{--page-accent:#f3c4b8}
+body[class*="page-"] .callout,
+body[class*="page-"] .warning,
+body[class*="page-"] .sample-meta span,
+body[class*="page-"] .tag-list span,
+body[class*="page-"] .sample-card{
+  background:var(--page-accent)!important;
+  color:#202126!important;
+  border:0!important;
+}
+body[class*="page-"] .sample-card p{color:#42454c!important}
+body[class*="page-"] .sample-card .read-more{color:#202126!important}
+body[class*="page-"] .sample-card:hover{filter:brightness(.97)}
